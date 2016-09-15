@@ -1,4 +1,6 @@
-* Install Android SDK
+* Install Android SDK  (https://dl.google.com/android/installer_r24.4.1-windows.exe)
+
+* Run SDK Manager and install updates + Extras/Intel x86 Emulator Accelerator (HAXM installer)
 
 * Add system variable **GRADLE_OPTS** with value `-Xmx1024m`
 
