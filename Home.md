@@ -4,7 +4,7 @@ To install required packages
 
 To install cordova native plugins:
 
-cordova plugin add plugin_name
+`cordova plugin add plugin_name`
 
 To build the application for device:
 
