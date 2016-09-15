@@ -2,6 +2,10 @@ To install required packages
 
 `npm install`
 
+To install cordova native plugins:
+
+cordova plugin add plugin_name
+
 To build the application for device:
 
 
